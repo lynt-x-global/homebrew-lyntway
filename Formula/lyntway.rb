@@ -9,28 +9,28 @@
 class Lyntway < Formula
   desc "Prove what your AI did with your data: verify receipts, govern MCP tool results"
   homepage "https://lyntway.com"
-  version "0.15.0"
+  version "0.16.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/lynt-x-global/lyntway-tools/releases/download/v#{version}/lyntway_#{version}_darwin_arm64.tar.gz"
-      sha256 "b7d830c222d7943fd22b8f5ebfcd39083f40760a1e2be9088ae66e4314678da6"
+      sha256 "94ee7b4088ef4c960c9e53f880a0092b5ac124ced134f2c3e93236d44ee64364"
     end
     on_intel do
       url "https://github.com/lynt-x-global/lyntway-tools/releases/download/v#{version}/lyntway_#{version}_darwin_amd64.tar.gz"
-      sha256 "2fc7e0180a5131101ccbb22cc973216974492be41a4710fe5b00f70332da3db0"
+      sha256 "faa746a4a227d127a6af8e2fca62da92d62febd90dfadcefe39ffd4c8e8af43d"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/lynt-x-global/lyntway-tools/releases/download/v#{version}/lyntway_#{version}_linux_arm64.tar.gz"
-      sha256 "cf6ad6e8a7c665dd6b35c407b6a8ce9cbe6461353e889e4c73714486785b3ed2"
+      sha256 "2bc5ef6e5949a9f335c96ae5ddceaa4491b664251333d8757032e08747924a64"
     end
     on_intel do
       url "https://github.com/lynt-x-global/lyntway-tools/releases/download/v#{version}/lyntway_#{version}_linux_amd64.tar.gz"
-      sha256 "3e6495aa74941b7ad52f6d66c18dec2abb687588fbf5e9fcfb94f75f2345484a"
+      sha256 "c13adeb554dfaef9d61d95d27f2efc7a4be9864d50803e983715ea1be5474ae5"
     end
   end
 
