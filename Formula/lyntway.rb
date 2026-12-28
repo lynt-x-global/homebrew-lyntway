@@ -40,26 +40,28 @@ class Lyntway < Formula
 
   def caveats
     <<~EOS
-      Start here. No account, no network call:
+      Start here, in a project:
+
+        lyntway connect
+
+      It finds the AI provider keys in the project, signs you in, moves
+      them behind Lyntway after asking, and makes one test request, so
+      every call gets a signed receipt. Everything it touches is backed
+      up first, and 'lyntway undo' reverses it.
+
+      No account, no network call:
 
         lyntway          what AI software is on this machine, what your
                          agents can reach, and which of those have a
                          credential sitting in the config beside them
-
-      Also with no account:
-
         lyntway-verify   checks a receipt, offline, forever
         lyntway-mcp      governs MCP tool results on this machine
+
+      Needs an account, to know which databases to front:
+
         lyntway-dbgateway  receipts every query an agent runs against
                          PostgreSQL, MySQL or MongoDB. Content never
                          leaves the process.
-
-      To route what is here and start recording what it sends:
-
-        lyntway connect
-
-      It shows you what it found and asks before changing anything.
-      Everything it touches is backed up, and 'lyntway undo' reverses it.
     EOS
   end
 
